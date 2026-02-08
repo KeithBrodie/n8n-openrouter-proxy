@@ -121,3 +121,7 @@ Error responses from OpenRouter are passed through via `onError: continueRegular
 - Usage logging: log timestamp, model, token count to a database or file
 - Anomaly alerting: send Telegram/Slack notification on usage spikes
 - Multi-provider: route different models to different upstream APIs
+
+---
+
+Built by [Keith Brodie](https://github.com/KeithBrodie) with [Claude Code](https://claude.ai/claude-code).
